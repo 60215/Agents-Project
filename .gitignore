@@ -1,0 +1,13 @@
+.env
+
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Генерируемая база данных (собирается из data/shop.sql)
+shop.db
+
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
