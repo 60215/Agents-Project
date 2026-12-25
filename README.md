@@ -45,9 +45,9 @@ print(res.output)
 
 ```python
 res_v2 = await run_eval(agent_v2, strict=True, version="v2", runs=3)
-summarize(res_v1_sres_v2ecu_pm, "v2 (фичи)")
+summarize(res_v2, "v2 (фичи)")
 print("\nОшибки v2:")
-for r in res_v1_secu_pm:
+for r in res_v2:
     if not r["ok"]:
         print(f"  ❌ {r['name']}: {r['ans'][:120]!r}")
 ```
